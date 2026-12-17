@@ -26,16 +26,14 @@
 </head>
 <body>
 <header>
-  <!-- E: wpisz własny tytuł i swoje imię i nazwisko -->
   <h1>Belka wspornikowa - analiza naprężeń MES</h1>
   <p>Kamil Surowiak · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
 </header>
 <main>
 
   <h2>Model 1 — naprężenia</h2>
-  <!-- C: src = wynik_02.glb;  F: zmień na wynik_03_scena.glb -->
   <model-viewer
-    src="wynik_02.glb"
+    src="wynik_03_scena.glb"
     ios-src="wynik_02.usdz"
     alt="Belka wspornikowa z mapą naprężeń von Misesa"
     ar
@@ -47,7 +45,7 @@
     camera-orbit="35deg 70deg auto">
     <button slot="ar-button" class="btn">Zobacz w AR na stole</button>
 
-    <!-- Dla chętnych: hotspot przy maksimum naprężeń. Usuń dwie linie z wykrzyknikami (otwierającą i zamykającą).
+    <!-- Dla chętnych: hotspot przy maksimum naprężeń. Usuń tę linię oraz linię zamykającą pod spodem, jeśli chcesz go włączyć.
     <button class="hotspot" slot="hotspot-max" data-position="0.002 0.010 -0.005" data-normal="0 1 0">
       <div class="hotspot-label">Maks. 288 MPa</div>
     </button>
@@ -56,16 +54,14 @@
 
   <div class="legend"><img src="legenda.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
 
-  <!-- E: napisz dwa-trzy zdania własnymi słowami -->
-  
   <div class="info">
-    <b>Co oglądasz:</b> <p>Maksimum naprężeń (ok. 287,6 MPa) występuje przy utwierdzeniu na górnej i dolnej krawędzi, ponieważ tam działa największy moment gnący i warstwy skrajne są najbardziej rozciągane/ściskane</p>
+    <b>Co oglądasz:</b> Model 3D stalowej belki wspornikowej o wymiarach 100 × 10 × 10 mm, utwierdzonej na jednym końcu i obciążonej siłą 500 N na wolnym końcu. Kolory przedstawiają rozkład naprężeń zredukowanych von Misesa policzony metodą elementów skończonych (MES).
+  </div>
   <div class="info">
-    <b>Gdzie jest maksimum i dlaczego:</b> TU WPISZ.
+    <b>Gdzie jest maksimum i dlaczego:</b> Maksimum naprężeń (ok. 287,6 MPa) występuje przy utwierdzeniu na górnej i dolnej krawędzi, ponieważ tam działa największy moment gnący, a warstwy skrajne są najbardziej rozciągane i ściskane.
   </div>
 
   <h2>Model 2 — animacja ugięcia (przemieszczenia ×10)</h2>
-  <!-- G: wgraj wynik_04_animacja.glb; do tego czasu to pole jest puste -->
   <model-viewer
     src="wynik_04_animacja.glb"
     alt="Animacja ugięcia belki wspornikowej"
@@ -84,3 +80,4 @@
 </main>
 </body>
 </html>
+
